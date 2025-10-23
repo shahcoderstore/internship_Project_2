@@ -1,0 +1,308 @@
+.PeopleFirst-section {
+    padding: 3rem 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.PeopleFirst-top {
+    width: 100%;
+    height: auto;
+    min-height: 500px;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    align-items: center;
+    justify-content: center;
+}
+
+.PeopleFirst-left {
+    position: relative;
+    width: 100%;
+    height: 400px;
+    left: 0;
+    top: 0;
+}
+
+.PeopleFirst-left img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    background-repeat: no-repeat;
+}
+
+.PeopleFirst-right {
+    padding: 2rem 1.5rem;
+    position: relative;
+    right: 0;
+    top: 0;
+    width: 100%;
+    z-index: 100;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1.5rem;
+    margin-top: -50px;
+}
+
+.PeopleFirst-right h2 {
+    color: RGBA(0, 0, 0, 0.8);
+    font-size: clamp(1.75rem, 5vw, 40px);
+    line-height: 1.3;
+    font-weight: 500;
+    margin: 0;
+}
+
+.PeopleFirst-right p {
+    color: RGB(102, 102, 102);
+    font-size: clamp(14px, 2.5vw, 16px);
+    line-height: 1.6;
+    font-weight: 400;
+    margin: 0;
+}
+
+.PeopleFirst-down {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem 1rem;
+    gap: 2rem;
+}
+
+.PeopleFirst-down-item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: start;
+    gap: 1rem;
+    flex: 1 1 250px;
+    max-width: 300px;
+}
+
+.PeopleFirst-down-item strong {
+    font-size: clamp(2.5rem, 6vw, 50px);
+    line-height: 1;
+    font-weight: 500;
+    width: auto;
+    color: RGBA(0, 0, 0, 0.8);
+}
+
+.PeopleFirst-down-item span {
+    font-size: clamp(16px, 3vw, 18px);
+    color: RGBA(0, 0, 0, 0.7);
+    line-height: 1.4;
+    font-weight: 400;
+}
+
+/* Tablet Devices */
+@media (min-width: 768px) {
+    .PeopleFirst-section {
+        padding: 4rem 1.5rem;
+        gap: 3rem;
+    }
+    
+    .PeopleFirst-top {
+        flex-direction: row;
+        min-height: 600px;
+    }
+    
+    .PeopleFirst-left {
+        position: absolute;
+        width: 55%;
+        height: 100%;
+    }
+    
+    .PeopleFirst-right {
+        position: absolute;
+        width: 50%;
+        right: 0;
+        top: 50%;
+        transform: translateY(-50%);
+        margin-top: 0;
+        padding: 2.5rem;
+    }
+    
+    .PeopleFirst-down {
+        padding: 2.5rem 1.5rem;
+        gap: 2.5rem;
+    }
+    
+    .PeopleFirst-down-item {
+        flex: 1 1 200px;
+    }
+}
+
+/* Desktop Devices */
+@media (min-width: 1024px) {
+    .PeopleFirst-section {
+        padding: 6rem 2rem;
+    }
+    
+    .PeopleFirst-top {
+        min-height: 700px;
+    }
+    
+    .PeopleFirst-right {
+        width: 45%;
+        padding: 3rem;
+        gap: 2rem;
+    }
+    
+    .PeopleFirst-right h2 {
+        line-height: 1.2;
+    }
+    
+    .PeopleFirst-down {
+        padding: 3rem 2rem;
+        gap: 3rem;
+    }
+    
+    .PeopleFirst-down-item {
+        flex: 1 1 250px;
+        max-width: 350px;
+    }
+}
+
+/* Large Desktop Screens */
+@media (min-width: 1200px) {
+    .PeopleFirst-section {
+        max-width: 1200px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+    
+    .PeopleFirst-right {
+        width: 40%;
+        padding: 4rem;
+    }
+}
+
+/* Mobile Devices */
+@media (max-width: 767px) {
+    .PeopleFirst-section {
+        padding: 2rem 0.5rem;
+        gap: 1.5rem;
+    }
+    
+    .PeopleFirst-top {
+        min-height: 400px;
+    }
+    
+    .PeopleFirst-left {
+        height: 300px;
+    }
+    
+    .PeopleFirst-right {
+        padding: 1.5rem 1rem;
+        margin-top: -30px;
+        gap: 1rem;
+    }
+    
+    .PeopleFirst-down {
+        padding: 1.5rem 0.5rem;
+        gap: 1.5rem;
+    }
+    
+    .PeopleFirst-down-item {
+        flex: 1 1 100%;
+        max-width: 100%;
+        justify-content: flex-start;
+    }
+}
+
+/* Small Mobile Devices */
+@media (max-width: 480px) {
+    .PeopleFirst-section {
+        padding: 1.5rem 0.5rem;
+    }
+    
+    .PeopleFirst-top {
+        min-height: 350px;
+    }
+    
+    .PeopleFirst-left {
+        height: 250px;
+    }
+    
+    .PeopleFirst-right {
+        padding: 1.25rem 0.75rem;
+        margin-top: -20px;
+        gap: 0.75rem;
+    }
+    
+    .PeopleFirst-down {
+        padding: 1rem 0.25rem;
+        gap: 1rem;
+    }
+    
+    .PeopleFirst-down-item {
+        gap: 0.75rem;
+    }
+    
+    .PeopleFirst-down-item strong {
+        font-size: 2rem;
+    }
+    
+    .PeopleFirst-down-item span {
+        font-size: 14px;
+    }
+}
+
+/* Extra Large Screens */
+@media (min-width: 1440px) {
+    .PeopleFirst-section {
+        max-width: 1400px;
+    }
+    
+    .PeopleFirst-top {
+        min-height: 800px;
+    }
+    
+    .PeopleFirst-right {
+        width: 35%;
+        padding: 5rem;
+    }
+}
+
+/* Hover effects for non-touch devices */
+@media (hover: hover) and (pointer: fine) {
+    .PeopleFirst-down-item {
+        transition: transform 0.3s ease;
+    }
+    
+    .PeopleFirst-down-item:hover {
+        transform: translateY(-3px);
+    }
+    
+    .PeopleFirst-down-item strong {
+        transition: color 0.3s ease;
+    }
+    
+    .PeopleFirst-down-item:hover strong {
+        color: RGB(232, 110, 208);
+    }
+}
+
+/* Print Styles */
+@media print {
+    .PeopleFirst-section {
+        padding: 2rem 0;
+    }
+    
+    .PeopleFirst-top {
+        min-height: auto;
+        flex-direction: column;
+    }
+    
+    .PeopleFirst-left,
+    .PeopleFirst-right {
+        position: relative;
+        width: 100%;
+    }
+    
+    .PeopleFirst-right {
+        margin-top: 1rem;
+    }
+}

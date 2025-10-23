@@ -1,0 +1,109 @@
+.HappyClients-section {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 3rem;
+}
+
+.HappyClients-top {
+
+    text-align: center;
+    width: auto;
+
+}
+
+.HappyClients-top span {
+
+    color: RGB(232, 110, 208);
+    font-size: 14px;
+    line-height: 22px;
+    font-weight: 600;
+    letter-spacing: 2px;
+
+}
+
+.HappyClients-top h2 {
+    font-size: 40px;
+    color:
+        RGBA(0, 0, 0, 0.8);
+
+    line-height: 60px;
+    font-weight: 500;
+    margin: 0.6rem;
+}
+
+.HappyClients-bottom {
+    display: flex;
+    align-items: start;
+    flex-direction: row;
+    justify-content: start;
+    width: 65%;
+    overflow-x: hidden;
+}
+
+.HappyClients-wrapper {
+    gap: 3rem;
+    display: flex;
+    align-items: start;
+    justify-content: start;
+    transform: translateX(-100px);
+    transition: all ease 0.6s;
+
+}
+
+.HappyClients-client {
+    padding: 1rem;
+    width: 370px;
+    height: 250px;
+    box-shadow: 1px 1px 10px #aaa;
+    flex-shrink: 0;
+}
+
+.HappyClients-client p {
+    color:
+        RGB(102, 102, 102);
+    font-size: 16px;
+    line-height: 29px;
+    font-weight: 400;
+
+}
+
+.HappyClients-profile {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    margin-top: 1.3rem;
+}
+
+.HappyClients-profile img {
+    width: 80px;
+    border-radius: 50%;
+}
+
+.button-container {
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.6rem;
+
+}
+
+.button-container button {
+    border: 3px solid rgb(212, 212, 212);
+    background-color: rgb(172, 172, 172);
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: all ease 0.6s;
+
+}
+
+
+.button-container button.active {
+    background-color:
+        RGB(232, 110, 208);
+}

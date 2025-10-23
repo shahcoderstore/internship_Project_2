@@ -1,0 +1,327 @@
+.OurAgents-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    margin: 3rem 0;
+    gap: 2rem;
+    padding: 0 1rem;
+}
+
+.OurAgents-toplevel {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 0.75rem;
+    width: 100%;
+    max-width: 800px;
+}
+
+.OurAgents-toplevel span {
+    font-size: clamp(11px, 2.5vw, 12px);
+    line-height: 1.5;
+    letter-spacing: 2px;
+    font-weight: 600;
+    color: RGB(232, 110, 208);
+    display: block;
+}
+
+.OurAgents-toplevel h2 {
+    color: RGBA(0, 0, 0, 0.8);
+    font-size: clamp(1.75rem, 5vw, 40px);
+    line-height: 1.3;
+    font-weight: 600;
+    margin: 0;
+}
+
+.OurAgents-middlelevel {
+    padding: 0 1rem;
+    width: 100%;
+}
+
+.OurAgents-clients-con {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: stretch;
+    justify-content: center;
+    gap: 2rem;
+    position: relative;
+    width: 100%;
+}
+
+.OurAgents-client {
+    flex: 1 1 300px;
+    max-width: 350px;
+    transition: transform 0.3s ease;
+}
+
+.OurAgents-client:hover {
+    transform: translateY(-5px);
+}
+
+.OurAgents-client:hover img {
+    transform: scale(1.05);
+}
+
+.OurAgents-client img {
+    transition: all ease 0.4s;
+    border-radius: 15px;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 3/4;
+    object-fit: cover;
+}
+
+.OurAgents-details {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 0.5rem;
+    padding: 1.5rem 1rem;
+    text-align: center;
+}
+
+.OurAgents-details p {
+    font-size: clamp(1.125rem, 3vw, 20px);
+    line-height: 1.3;
+    font-weight: 500;
+    margin: 0;
+    color: RGBA(0, 0, 0, 0.9);
+}
+
+.OurAgents-details span {
+    color: RGB(102, 102, 102);
+    font-size: clamp(14px, 2.5vw, 16px);
+    line-height: 1.4;
+    font-weight: 400;
+    margin: 0;
+}
+
+/* Tablet Devices */
+@media (min-width: 768px) {
+    .OurAgents-section {
+        margin: 4rem 0;
+        gap: 2.5rem;
+        padding: 0 1.5rem;
+    }
+    
+    .OurAgents-toplevel {
+        gap: 1rem;
+    }
+    
+    .OurAgents-middlelevel {
+        padding: 0 1.5rem;
+    }
+    
+    .OurAgents-clients-con {
+        gap: 2.5rem;
+    }
+    
+    .OurAgents-client {
+        flex: 1 1 calc(50% - 2.5rem);
+        max-width: calc(50% - 2.5rem);
+    }
+    
+    .OurAgents-details {
+        padding: 1.5rem;
+        gap: 0.75rem;
+    }
+}
+
+/* Desktop Devices */
+@media (min-width: 1024px) {
+    .OurAgents-section {
+        margin: 5rem 0;
+        gap: 3rem;
+        padding: 0 2rem;
+    }
+    
+    .OurAgents-middlelevel {
+        padding: 0 2rem;
+    }
+    
+    .OurAgents-clients-con {
+        gap: 3rem;
+    }
+    
+    .OurAgents-client {
+        flex: 1 1 calc(33.333% - 3rem);
+        max-width: calc(33.333% - 3rem);
+    }
+    
+    .OurAgents-details {
+        padding: 2rem 1rem;
+        gap: 1rem;
+    }
+}
+
+/* Large Desktop Screens */
+@media (min-width: 1200px) {
+    .OurAgents-section {
+        max-width: 1200px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+    
+    .OurAgents-clients-con {
+        gap: 3.5rem;
+    }
+    
+    .OurAgents-client {
+        flex: 1 1 270px;
+        max-width: 300px;
+    }
+}
+
+/* Mobile Devices */
+@media (max-width: 767px) {
+    .OurAgents-section {
+        margin: 2rem 0;
+        gap: 1.5rem;
+        padding: 0 0.5rem;
+    }
+    
+    .OurAgents-toplevel {
+        gap: 0.5rem;
+    }
+    
+    .OurAgents-middlelevel {
+        padding: 0 0.5rem;
+    }
+    
+    .OurAgents-clients-con {
+        gap: 1.5rem;
+    }
+    
+    .OurAgents-client {
+        flex: 1 1 100%;
+        max-width: 100%;
+    }
+    
+    .OurAgents-details {
+        padding: 1rem 0.5rem;
+    }
+}
+
+/* Small Mobile Devices */
+@media (max-width: 480px) {
+    .OurAgents-section {
+        margin: 1.5rem 0;
+        gap: 1rem;
+        padding: 0 0.25rem;
+    }
+    
+    .OurAgents-toplevel span {
+        letter-spacing: 1px;
+    }
+    
+    .OurAgents-toplevel h2 {
+        font-size: 1.5rem;
+    }
+    
+    .OurAgents-middlelevel {
+        padding: 0 0.25rem;
+    }
+    
+    .OurAgents-clients-con {
+        gap: 1rem;
+    }
+    
+    .OurAgents-client img {
+        border-radius: 10px;
+    }
+    
+    .OurAgents-details {
+        padding: 0.75rem 0.25rem;
+        gap: 0.25rem;
+    }
+    
+    .OurAgents-details p {
+        font-size: 1rem;
+    }
+    
+    .OurAgents-details span {
+        font-size: 13px;
+    }
+}
+
+/* Extra Large Screens */
+@media (min-width: 1440px) {
+    .OurAgents-section {
+        max-width: 1400px;
+    }
+    
+    .OurAgents-clients-con {
+        gap: 4rem;
+    }
+    
+    .OurAgents-client {
+        flex: 1 1 300px;
+        max-width: 320px;
+    }
+}
+
+/* Hover effects for non-touch devices */
+@media (hover: hover) and (pointer: fine) {
+    .OurAgents-client {
+        transition: transform 0.3s ease;
+    }
+    
+    .OurAgents-client:hover {
+        transform: translateY(-8px);
+    }
+    
+    .OurAgents-client:hover img {
+        transform: scale(1.08);
+    }
+    
+    .OurAgents-details p {
+        transition: color 0.3s ease;
+    }
+    
+    .OurAgents-client:hover .OurAgents-details p {
+        color: RGB(232, 110, 208);
+    }
+}
+
+/* Reduced motion for accessibility */
+@media (prefers-reduced-motion: reduce) {
+    .OurAgents-client,
+    .OurAgents-client img {
+        transition: none;
+    }
+    
+    .OurAgents-client:hover {
+        transform: none;
+    }
+    
+    .OurAgents-client:hover img {
+        transform: none;
+    }
+}
+
+/* Print Styles */
+@media print {
+    .OurAgents-section {
+        margin: 2rem 0;
+        break-inside: avoid;
+    }
+    
+    .OurAgents-clients-con {
+        display: block;
+    }
+    
+    .OurAgents-client {
+        display: inline-block;
+        width: 48%;
+        margin-bottom: 2rem;
+        break-inside: avoid;
+    }
+    
+    .OurAgents-client img {
+        filter: grayscale(100%);
+    }
+}

@@ -1,0 +1,275 @@
+.home_section {
+    position: relative;
+    width: 100%;
+    height: auto;
+}
+
+.boundry {
+    height: 100vh;
+    padding-bottom: 5rem;
+    position: relative;
+}
+
+.main-img-con {
+    position: relative;
+    width: 100%;
+    height: 95%;
+    background-image: url("https://preview.colorlib.com/theme/uptown/images/bg_1.jpg.webp");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    clip-path: polygon(0 0, 100% 0, 100% 90%, 50% 100%, 0 90%);
+}
+
+.content-con {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 1.5rem;
+    padding: 1rem;
+    text-align: center;
+}
+
+.content-con h1 {
+    color: RGBA(0, 0, 0, 0.8);
+    font-size: clamp(2rem, 5vw, 60px);
+    line-height: 1.2;
+    font-weight: 400;
+    margin: 0;
+    padding: 0 1rem;
+}
+
+.content-con p {
+    width: 90%;
+    max-width: 800px;
+    color: RGBA(0, 0, 0, 0.8);
+    line-height: 1.5;
+    font-size: clamp(1rem, 2.5vw, 18px);
+    font-weight: 400;
+    margin-bottom: 1rem;
+}
+
+.content-con .input-con {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    width: 90%;
+    max-width: 600px;
+    background-color: white;
+    height: 60px;
+    border-radius: 40px;
+    margin: 0 auto;
+}
+
+.input-con input {
+    outline: none;
+    border: none;
+    background-color: transparent;
+    position: absolute;
+    width: 85%;
+    height: 80%;
+    font-size: clamp(1rem, 2vw, 1.3rem);
+    border-radius: 30px;
+    padding: 0 1rem;
+    left: 0;
+    right: 0;
+    margin: 0 auto;
+}
+
+.input-con button {
+    position: absolute;
+    right: 5px;
+    width: 50px;
+    height: 50px;
+    border: none;
+    border-radius: 50%;
+    background-color: RGB(232, 110, 208);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.arraow {
+    z-index: 100;
+    position: absolute;
+    top: 86%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: RGB(232, 110, 208);
+    color: white;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Tablet Devices */
+@media (min-width: 768px) and (max-width: 1024px) {
+    .content-con {
+        gap: 2rem;
+        padding: 2rem;
+    }
+    
+    .content-con p {
+        width: 80%;
+    }
+    
+    .content-con .input-con {
+        width: 70%;
+        height: 65px;
+    }
+    
+    .input-con button {
+        width: 55px;
+        height: 55px;
+        right: 8px;
+    }
+    
+    .arraow {
+        width: 70px;
+        height: 70px;
+    }
+}
+
+/* Desktop Devices */
+@media (min-width: 1025px) {
+    .content-con {
+        gap: 2rem;
+        padding: 1rem 0px;
+    }
+    
+    .content-con p {
+        width: 60%;
+    }
+    
+    .content-con .input-con {
+        width: 50%;
+        height: 70px;
+    }
+    
+    .input-con input {
+        width: 90%;
+    }
+    
+    .input-con button {
+        width: 9%;
+        height: 55px;
+        right: 10px;
+    }
+    
+    .arraow {
+        width: 80px;
+        height: 80px;
+    }
+}
+
+/* Mobile Devices */
+@media (max-width: 767px) {
+    .boundry {
+        height: auto;
+        min-height: 100vh;
+        padding-bottom: 3rem;
+    }
+    
+    .main-img-con {
+        height: 85vh;
+        min-height: 600px;
+        clip-path: polygon(0 0, 100% 0, 100% 95%, 50% 100%, 0 95%);
+    }
+    
+    .content-con {
+        gap: 1rem;
+        padding: 0.5rem;
+    }
+    
+    .content-con h1 {
+        font-size: 2rem;
+        line-height: 1.1;
+    }
+    
+    .content-con p {
+        width: 95%;
+        margin-bottom: 0.5rem;
+    }
+    
+    .content-con .input-con {
+        height: 50px;
+        width: 95%;
+    }
+    
+    .input-con input {
+        font-size: 1rem;
+        width: 80%;
+    }
+    
+    .input-con button {
+        width: 40px;
+        height: 40px;
+        right: 5px;
+    }
+    
+    .arraow {
+        width: 50px;
+        height: 50px;
+        top: 88%;
+    }
+}
+
+/* Small Mobile Devices */
+@media (max-width: 480px) {
+    .main-img-con {
+        height: 80vh;
+        min-height: 500px;
+    }
+    
+    .content-con h1 {
+        font-size: 1.8rem;
+    }
+    
+    .content-con p {
+        font-size: 0.9rem;
+        line-height: 1.4;
+    }
+    
+    .content-con .input-con {
+        height: 45px;
+    }
+    
+    .input-con input {
+        font-size: 0.9rem;
+    }
+    
+    .input-con button {
+        width: 35px;
+        height: 35px;
+    }
+    
+    .arraow {
+        width: 45px;
+        height: 45px;
+    }
+}
+
+/* Extra Large Screens */
+@media (min-width: 1440px) {
+    .content-con h1 {
+        font-size: 70px;
+        line-height: 76px;
+    }
+    
+    .content-con p {
+        font-size: 20px;
+        line-height: 30px;
+    }
+}

@@ -1,0 +1,9 @@
+* {
+  /* border: 3px solid blue; */
+  width: 100%;
+  margin: 0px;
+  padding: 0px;
+
+  font-family:  "Nunito Sans",Arial ,sans-serif;
+  box-sizing: border-box;
+}

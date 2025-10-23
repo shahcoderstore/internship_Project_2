@@ -1,0 +1,125 @@
+.sec_header {
+    padding: 1rem;
+ 
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    max-width: 100%;
+    margin-inline: 1rem;
+    width: calc(100% - 2rem);
+    position: absolute;
+    z-index: 10;
+    transition: height ease .3s;
+}
+
+
+
+.name {
+    text-decoration: none;
+    line-height: 36px;
+    font-size: 20px;
+    font-weight: 800;
+    color: black;
+
+}
+
+.links {
+    text-align: center;
+    color: black;
+    line-height: 27px;
+    font-size: 15px;
+    font-weight: 400;
+    text-decoration: none;
+    font-family: "Nunito Sans", Arial, sans-serif;
+}
+
+.links:hover {
+    color:
+    #E86ED0;
+}
+.active-link{
+    color:
+    #E86ED0;
+    font-size: 16px;
+    font-weight: 600;
+
+    
+}
+
+.right_side_header {
+
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+    padding: 10px;
+
+}
+
+
+.toggle {
+    background-color: black;
+    color: white;
+    padding: 0.6rem;
+    width: 180px;
+   
+    align-items: center;
+    justify-content: center;
+    gap: 0.6rem;
+    font-size: 18px;
+    display: none;
+}
+
+.menu {
+    font-size: 22px;
+    width: auto;
+
+}
+
+@media (max-width: 1000px) {
+   
+    
+
+    .sec_header {
+        background-color: black;
+        width: 100%;
+        margin-inline: 0rem;
+        position: relative;
+        z-index: 10;
+        overflow: hidden;
+
+    }
+
+    .name {
+        color: white;
+    }
+
+    .toggle {
+        display: flex;
+        border: none;
+        cursor: pointer;
+    }
+
+    .right_side_header {
+        width: 100%;
+        flex-direction: column;
+        justify-content: start;
+        text-align: start;
+        align-items: start;
+        position: absolute;
+        top: 5rem;
+        color: aliceblue;
+        display: none;
+    }
+    .right_side_header.active{
+         display: flex;
+        
+    }
+
+    .links {
+        /* border: 2px solid blue; */
+        text-align: start;
+        color: white;
+        font-size: 17px;
+    }
+}

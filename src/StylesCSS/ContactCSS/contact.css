@@ -1,0 +1,158 @@
+/* ======================================= */
+/* 1. Base Styles (Desktop First / Default) */
+/* ======================================= */
+
+.contact {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+    /* Bade screens par gap zyada rakha */
+    gap: 5rem; 
+    padding: 2rem;
+}
+
+/* --- Contact Info Section --- */
+.contact-info-con {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row; /* Default: Horizontal */
+    text-align: center;
+    /* Flex children ke darmiyan space dene ke liye */
+    gap: 1rem; 
+    /* Width ko 90% tak kar diya taake thoda breathing room mile */
+    width: 90%; 
+    max-width: 1200px;
+}
+
+.contact-info {
+    /* Bade screen par 33.33% tak de diya taake 3 items fit ho saken */
+    width: 33.33%; 
+    min-width: 150px; /* Agar screen bahut choti ho tab bhi zyada chota na ho */
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 0.6rem;
+}
+
+/* --- Form Section --- */
+.form-conainer {
+    gap: 3rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    width: 90%;
+    max-width: 700px; /* Form container ki maximum width set kar di */
+}
+
+.heading {
+    /* Desktop par 70% width tak rakh liya taake heading zyada lamba na ho */
+    width: 70%; 
+    max-width: 600px;
+    line-height: 36px;
+    font-weight: 500;
+    color: RGBA(0, 0, 0, 0.8);
+}
+
+form {
+    /* Form ki default width ko 80% rakha, center mein achcha dikhega */
+    width: 80%; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 1rem;
+    gap: 1rem;
+}
+
+/* Input aur textarea ko 100% width tak phaila diya */
+form input,
+form textarea {
+    width: 100%; 
+    box-sizing: border-box; /* Padding aur border width ke andar shamil honge */
+    padding: 1rem 0.6rem;
+    border-radius: 0.6rem;
+    border: 1px solid RGBA(0, 0, 0, 0.8);
+}
+
+form input[type="button"] {
+    background-color: #E86ED0;
+    border: none;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+form textarea {
+    height: 150px;
+    resize: none;
+}
+
+/* ======================================= */
+/* 2. Media Queries (Mobile, Tablet Support) */
+/* ======================================= */
+
+/* --- Tablet Devices (Max width 768px) --- */
+@media (max-width: 768px) {
+    
+    /* Contact info container mein zyada gap de diya */
+    .contact {
+        gap: 3rem;
+    }
+
+    /* Contact info items (e.g., phone, email) ko 
+       ek hi line mein rakhne ke bajaaye 50% width de di,
+       taake 2 items ek line mein aa saken. */
+    .contact-info {
+        width: 50%;
+        margin-bottom: 1.5rem; /* Neeche thodi space de di */
+    }
+    
+    /* Jab screen 768px se kam ho to form ki width zyada kar di */
+    form {
+        width: 90%; 
+    }
+    
+    /* Heading ki width ko bhi badha diya */
+    .heading {
+        width: 90%;
+        font-size: 1.2rem;
+        line-height: 1.5;
+    }
+}
+
+/* --- Mobile Devices (Max width 480px) --- */
+@media (max-width: 480px) {
+    
+    /* Contact info items (phone, email) ko vertical (ek ke neeche ek) 
+       karne ke liye main container ki direction change kar di */
+    .contact-info-con {
+        flex-direction: column;
+        gap: 2rem;
+    }
+    
+    /* Har info item ki width ko 80% tak phaila diya */
+    .contact-info {
+        width: 80%;
+        /* margin-bottom ko hata diya kyuni gap control kar raha hai */
+        margin-bottom: 0; 
+    }
+    
+    /* Mobile par form aur heading ko full width ke qareeb kar diya */
+    form, .heading {
+        width: 95%;
+    }
+    
+    /* Fonts ko thoda chota kar diya */
+    .contact-info span, 
+    .contact-info p,
+    form input,
+    form textarea {
+        font-size: 15px;
+    }
+}

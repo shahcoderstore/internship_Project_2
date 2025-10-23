@@ -1,0 +1,258 @@
+.home_section {
+    position: relative;
+    width: 100%;
+    height: auto;
+}
+
+.boundry {
+    height: 100vh;
+    min-height: 600px;
+    max-height: 1200px;
+    padding-bottom: 3rem;
+    position: relative;
+}
+
+.main-img-con {
+    position: relative;
+    width: 100%;
+    height: 95%;
+    background-image: url("https://preview.colorlib.com/theme/uptown/images/bg_1.jpg.webp");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    clip-path: polygon(0 0, 100% 0, 100% 90%, 50% 100%, 0 90%);
+}
+
+.content-con {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 1.5rem;
+    padding: 1rem;
+    text-align: center;
+    width: 90%;
+    max-width: 1200px;
+}
+
+.content-con h1 {
+    color: RGBA(0, 0, 0, 0.8);
+    font-size: clamp(2rem, 6vw, 60px);
+    line-height: 1.2;
+    font-weight: 400;
+    margin: 0;
+}
+
+.intro {
+    width: auto;
+    max-width: 150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.intro span {
+    justify-content: start;
+    align-items: start;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+.arraow {
+    z-index: 100;
+    position: absolute;
+    top: 90%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: clamp(50px, 12vw, 80px);
+    height: clamp(50px, 12vw, 80px);
+    border-radius: 50%;
+    background-color: RGB(232, 110, 208);
+    color: white;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* Tablet Devices */
+@media (min-width: 768px) and (max-width: 1024px) {
+    .boundry {
+        height: 80vh;
+        min-height: 500px;
+        padding-bottom: 4rem;
+    }
+
+    .content-con {
+        gap: 2rem;
+        padding: 2rem 0;
+    }
+
+    .main-img-con {
+        clip-path: polygon(0 0, 100% 0, 100% 88%, 50% 100%, 0 88%);
+    }
+}
+
+/* Desktop Devices */
+@media (min-width: 1025px) {
+    .content-con {
+        gap: 2rem;
+        padding: 1rem 0;
+    }
+}
+
+/* Mobile Devices */
+@media (max-width: 767px) {
+    .boundry {
+        height: 70vh;
+
+        padding-bottom: 2rem;
+    }
+
+    .main-img-con {
+        height: 85%;
+        clip-path: polygon(0 0, 100% 0, 100% 95%, 50% 100%, 0 95%);
+    }
+
+    .content-con {
+        gap: 1rem;
+        padding: 0.5rem;
+    }
+
+    .content-con h1 {
+        font-size: 1.8rem;
+        line-height: 1.1;
+    }
+
+    .arraow {
+        top: 100%;
+        width: 60px;
+        height: 60px;
+    }
+}
+
+/* Small Mobile Devices */
+@media (max-width: 480px) {
+
+    .boundry {
+        height: 70vh;
+        min-height: 350px;
+        padding-bottom: 1.5rem;
+    }
+
+    .main-img-con {
+        height: 80%;
+        clip-path: polygon(0 0, 100% 0, 100% 96%, 50% 100%, 0 96%);
+    }
+
+    .content-con {
+        gap: 0.75rem;
+    }
+
+    .content-con h1 {
+        font-size: 1.5rem;
+    }
+
+    .arraow {
+
+        top: 93%;
+        width: 50px;
+        height: 50px;
+    }
+
+    .intro {
+        max-width: 120px;
+    }
+}
+
+/* Landscape Mobile Devices */
+@media (max-height: 500px) and (orientation: landscape) {
+    .boundry {
+        height: 100vh;
+        min-height: 300px;
+    }
+
+    .main-img-con {
+        height: 90%;
+    }
+
+    .content-con {
+        gap: 0.5rem;
+        padding: 0.25rem;
+    }
+
+    .content-con h1 {
+        font-size: 1.5rem;
+    }
+
+    .arraow {
+        top: 82%;
+        width: 40px;
+        height: 40px;
+    }
+}
+
+/* Extra Large Screens */
+@media (min-width: 1440px) {
+    .boundry {
+        height: 100vh;
+        max-height: 1400px;
+    }
+
+    .content-con h1 {
+        font-size: 70px;
+        line-height: 76px;
+    }
+}
+
+/* Hover effects for non-touch devices */
+@media (hover: hover) and (pointer: fine) {
+    .arraow:hover {
+        background-color: RGB(210, 90, 190);
+        transform: translate(-50%, -50%) scale(1.1);
+    }
+}
+
+/* Reduced motion for accessibility */
+@media (prefers-reduced-motion: reduce) {
+    .arraow {
+        transition: none;
+    }
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+    .content-con h1 {
+        color: #000000;
+    }
+
+    .arraow {
+        background-color: #000000;
+        border: 2px solid #ffffff;
+    }
+}
+
+/* Print Styles */
+@media print {
+    .main-img-con {
+        background: none !important;
+        clip-path: none;
+        height: auto;
+    }
+
+    .boundry {
+        height: auto;
+        page-break-after: always;
+    }
+
+    .arraow {
+        display: none;
+    }
+}

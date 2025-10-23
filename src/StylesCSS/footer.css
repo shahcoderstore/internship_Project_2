@@ -1,0 +1,142 @@
+/* ========================================= */
+/* 1. Base Styles (Desktop First / Default) */
+/* ========================================= */
+
+.Footer-section {
+    background-color: #FAFAFA;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    /* row-gap ko thoda kam kiya */
+    row-gap: 5rem; 
+    
+    /* Height: 60vh ko min-height se badal diya taake content overflow na ho */
+    min-height: 50vh; 
+    width: 100%;
+    /* Padding bottom zyada rakha taake down section ko space mile */
+    padding: 3rem 1.5rem 2rem 1.5rem;
+    box-sizing: border-box;
+}
+
+/* Footer Top (Main content area) */
+.Footer-top {
+    /* Main columns ko space between de diya */
+    display: flex;
+    align-items: flex-start; /* Items top se shuru hon */
+    justify-content: space-between; 
+    gap: 2rem; /* Column gap thoda badha diya */
+    width: 100%;
+    max-width: 1200px; /* Maximum width set kar di */
+}
+
+/* Footer Column Container (e.g., About, Links, Contact) */
+.Footer-con {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start; /* Text/items left align rahen */
+    justify-content: start;
+    height: 100%;
+    gap: 1.5rem; /* Gap kam kar diya */
+    
+    /* Har column ko flex-grow de diya taake woh available space le sake */
+    flex-grow: 1; 
+    /* Ek base width de di taake choti screen par wrap ho saken */
+    min-width: 180px; 
+}
+
+.Footer-con h2 {
+    font-size: 20px;
+    line-height: 30px;
+    font-weight: 700; /* Heading ko thoda bold kar diya */
+}
+
+.Footer-con p, 
+.items {
+    color: RGBA(0, 0, 0, 0.7);
+    font-size: 16px;
+    line-height: 29px;
+    font-weight: 400;
+}
+
+/* Footer Down (Copyright / Bottom Text) */
+.Footer-down {
+    text-align: center;
+    padding-top: 1rem;
+    width: 100%;
+}
+
+.items {
+    /* Ye items ek column mein hi theek hain */
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+
+/* ========================================= */
+/* 2. Media Queries (Tablet and Mobile) */
+/* ========================================= */
+
+/* --- Tablet Devices (Max width 768px) --- */
+@media (max-width: 768px) {
+    .Footer-section {
+        /* Padding thoda badhaya */
+        padding: 2rem 1rem; 
+        row-gap: 3rem;
+    }
+    
+    /* Tablet par 2 columns ek line mein aur baaqi neeche aayenge */
+    .Footer-top {
+        /* Wrap karne ki ijazat di */
+        flex-wrap: wrap; 
+        justify-content: space-between;
+    }
+    
+    .Footer-con {
+        /* Har column ko 45% width de di taake do columns ek line mein aa saken */
+        width: 45%; 
+        min-width: 250px; /* Minimum width badha di */
+        margin-bottom: 2rem; /* Wrap hone par neeche gap */
+    }
+}
+
+/* --- Mobile Devices (Max width 480px) --- */
+@media (max-width: 480px) {
+    
+    .Footer-section {
+        /* Mobile par padding aur kam kar di */
+        padding: 2rem 0.8rem; 
+        row-gap: 2rem;
+        min-height: auto; /* Height ko auto rakha */
+    }
+
+    /* Mobile par saare columns ko vertical stack (ek ke neeche ek) kar diya */
+    .Footer-top {
+        flex-direction: column;
+        align-items: center; /* Center align kiya */
+        gap: 0;
+    }
+
+    .Footer-con {
+        /* Har column ko full width de di */
+        width: 100%; 
+        max-width: none;
+        align-items: center; /* Mobile par text ko center kar diya */
+        margin-bottom: 2.5rem;
+        text-align: center;
+    }
+    
+    /* Mobile par text bhi center align hoga */
+    .Footer-con h2 {
+        text-align: center;
+    }
+    .Footer-con p {
+        text-align: center;
+    }
+
+    /* Items list ko bhi center kar diya */
+    .items {
+        align-items: center;
+    }
+}

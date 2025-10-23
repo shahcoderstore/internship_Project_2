@@ -1,0 +1,87 @@
+.OurAgents-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+    margin: 6rem 0;
+    gap: 3rem;
+}
+
+.OurAgents-toplevel {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    /* border: 3px solid blue; */
+    gap: 1rem;
+
+}
+
+.OurAgents-toplevel span {
+    font-size: 12px;
+    line-height: 22px;
+    letter-spacing: 2px;
+    font-weight: 600;
+
+
+    color: RGB(232, 110, 208);
+}
+
+.OurAgents-toplevel h2 {
+    color: RGBA(0, 0, 0, 0.8);
+    font-size: 40px;
+    line-height: 60px;
+
+}
+
+.OurAgents-middlelevel {
+    padding: 0px 2rem;
+}
+
+.OurAgents-clients-con {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    /* border: 3px solid blue; */
+    position: relative;
+
+}
+
+.OurAgents-client:hover img {
+    transform: scale(1.1);
+}
+
+.OurAgents-client img {
+    transition: all ease .4s;
+    border-radius: 20px;
+    width: 270px;
+}
+
+.OurAgents-details {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 0.5rem;
+    padding: 1rem 0;
+
+}
+
+.OurAgents-details p {
+    font-size: 20px;
+    line-height: 26px;
+    font-weight: 500;
+
+}
+
+.OurAgents-details span {
+    color:
+        RGB(102, 102, 102);
+    font-size: 16px;
+    line-height: 26px;
+    font-weight: 400;
+
+}
